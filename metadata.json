@@ -1,0 +1,7 @@
+{
+  "name": "VibePaper",
+  "description": "Generate stunning mobile wallpapers using the free Gemini 2.5 Flash Image model. Describe your vibe, remix existing images, and export in custom aspect ratios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
